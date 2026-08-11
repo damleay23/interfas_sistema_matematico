@@ -1,0 +1,30 @@
+# Executables
+*.exe
+*.out
+*.app
+*.o
+*.so
+
+# Compilation
+*.obj
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+output/
+
+# Debug
+debug/
+.gdb_history
